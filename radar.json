@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:16:44.775077+00:00",
+  "generated_at": "2026-11-28T17:09:14.940019+00:00",
   "window_start": "2026-11-29",
   "window_end": "2026-12-05",
   "source": "Pickx via iptv-org/epg",
@@ -73,7 +73,7 @@
     },
     {
       "start": "2026-11-29T19:47:00+00:00",
-      "stop": "2026-11-29T22:12:00+00:00",
+      "stop": "2026-11-29T22:13:00+00:00",
       "channel": "Tipik",
       "title": "Gone Girl",
       "subtitle": "",
