@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T17:09:14.940019+00:00",
+  "generated_at": "2026-11-29T14:19:01.722299+00:00",
   "window_start": "2026-11-29",
-  "window_end": "2026-12-05",
+  "window_end": "2026-12-06",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 11,
+  "count": 12,
   "programmes": [
     {
       "start": "2026-11-29T17:50:00+00:00",
@@ -278,6 +278,27 @@
         "Rhys Yates"
       ],
       "description": "Lorsque son unité est attaquée par des combattants talibans au cours de la recherche d'un dépôt de munitions, le sergent de l'US Army, John Kinley (Jake Gyllenhaal) est gravement blessé. Les talibans à leurs trousses, l'interprète afghan Ahmed (Dar Salim) risque sa propre vie pour le transporter, en terrain hostile, afin de le sauver. Le voyage des deux hommes ne fait que commencer.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-06T20:00:00+00:00",
+      "stop": "2026-12-06T22:20:00+00:00",
+      "channel": "Arte",
+      "title": "Inception",
+      "subtitle": "",
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "matched_director": "Christopher Nolan",
+      "actors": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page",
+        "Tom Hardy",
+        "Ken Watanabe",
+        "Dileep Rao"
+      ],
+      "description": "Dom Cobb est un voleur capable de s'approprier les secrets des individus en s'infiltrant dans leurs esprits au moment où ils rêvent. Ce talent exceptionnel lui vaut d'être très recherché dans le monde de l'espionnage industriel. Pour avoir une chance de retrouver une vie normale, il doit accomplir une ultime mission, l'inception. Au lieu de voler un rêve, cette fois, Cobb va devoir implanter une idée dans un esprit. Cobb se voit offrir une chance de rédemption, une dernière tentative pourrait lui redonner son ancienne vie mais il doit tenter l'impossible. Au lieu d'un parfait cambriolage, Cobb et son équipe de spécialistes doivent implanter une idée plutôt que de la dérober. S'ils y parviennent, cela pourrait être le crime parfait.",
       "category": "Action"
     }
   ]
