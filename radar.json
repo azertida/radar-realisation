@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T06:04:58.827395+00:00",
-  "window_start": "2026-12-01",
+  "generated_at": "2026-12-03T05:07:11.520943+00:00",
+  "window_start": "2026-12-03",
   "window_end": "2026-12-09",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
@@ -49,30 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 10,
+  "count": 9,
   "programmes": [
-    {
-      "start": "2026-12-01T23:30:00+00:00",
-      "stop": "2026-12-02T01:10:00+00:00",
-      "channel": "BBC One",
-      "title": "Last Christmas",
-      "subtitle": "",
-      "directors": [
-        "Paul Feig",
-        "James Mangold"
-      ],
-      "matched_director": "Paul Feig",
-      "actors": [
-        "Emilia Clarke",
-        "Henry Golding",
-        "Emma Thompson",
-        "Boris Isakovic",
-        "Lucy Miller",
-        "Maxim Baldry"
-      ],
-      "description": "Always unlucky in love, Kate takes a job as a department store elf during the Christmas season, only to find her life changed by the charming Tom. But sometimes, you gotta let the snow fall where it may, you gotta listen to your heart ... and have faith.",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-03T21:41:00+00:00",
       "stop": "2026-12-04T01:04:00+00:00",
