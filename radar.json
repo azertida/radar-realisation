@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T17:28:05.043915+00:00",
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-11",
+  "generated_at": "2026-12-06T14:28:18.536511+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,50 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 7,
+  "count": 9,
   "programmes": [
-    {
-      "start": "2026-12-04T23:35:00+00:00",
-      "stop": "2026-12-05T01:00:00+00:00",
-      "channel": "BBC One",
-      "title": "Planes, Trains & Automobiles",
-      "subtitle": "",
-      "directors": [
-        "John Hughes",
-        "John Hugues"
-      ],
-      "matched_director": "John Hughes",
-      "actors": [
-        "Steve Martin",
-        "John Candy",
-        "William Windom",
-        "Michael McKean",
-        "Edie McClurg",
-        "Kevin Bacon"
-      ],
-      "description": "Comedy film starring Steve Martin and John Candy trying to get home for Thanksgiving after flights are cancelled due to bad weather.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-05T12:26:00+00:00",
-      "stop": "2026-12-05T14:26:00+00:00",
-      "channel": "Action",
-      "title": "The Covenant : Mission en Afghanistan",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Jake Gyllenhaal",
-        "Dar Salim",
-        "Sean Sagar",
-        "Jason Wong",
-        "Rhys Yates"
-      ],
-      "description": "Lorsque son unité est attaquée par des combattants talibans au cours de la recherche d'un dépôt de munitions, le sergent de l'US Army, John Kinley (Jake Gyllenhaal) est gravement blessé. Les talibans à leurs trousses, l'interprète afghan Ahmed (Dar Salim) risque sa propre vie pour le transporter, en terrain hostile, afin de le sauver. Le voyage des deux hommes ne fait que commencer.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-06T20:00:00+00:00",
       "stop": "2026-12-06T22:20:00+00:00",
@@ -195,6 +153,90 @@
       ],
       "description": "After his home is conquered by the tyrannical emperors who now lead Rome, Lucius is forced to enter the Colosseum and must look to his past to find strength to return the glory of Rome to its people. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-13T12:30:00+00:00",
+      "stop": "2026-12-13T14:10:00+00:00",
+      "channel": "Arte",
+      "title": "Dunkerque",
+      "subtitle": "",
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "matched_director": "Christopher Nolan",
+      "actors": [
+        "Fionn Whitehead",
+        "Damien Bonnard",
+        "Aneurin Barnard",
+        "Tom Hardy",
+        "Tom Glynn-Carney",
+        "Jack Lowden"
+      ],
+      "description": "Mai 1940, alors que la Seconde Guerre mondiale fait rage, les nazis encerclent Dunkerque et exigent que les alliés déposent leurs armes. De l'autre côté de la Manche, une gigantesque opération militaire s'organise pour venir en aide aux 400 000 soldats britanniques, français et belges pris au piège dans la ville portuaire. Et, alors que tout espoir semble perdu pour les infortunés, le miracle se produit. Parmi eux, un père et son fils déterminés à se rendre à destination malgré les nombreux bombardements et les recommandations contraires d'un soldat traumatisé repêché en cours de route.",
+      "category": "War"
+    },
+    {
+      "start": "2026-12-13T20:15:00+00:00",
+      "stop": "2026-12-13T23:05:00+00:00",
+      "channel": "TF1",
+      "title": "Dune: Deuxième partie",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "matched_director": "Denis Villeneuve",
+      "actors": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler"
+      ],
+      "description": "Paul Atréides se rallie à Chani et aux Fremen tout en préparant sa revanche contre ceux qui ont détruit sa famille. Alors qu'il doit faire un choix entre l'amour de sa vie et le destin de la galaxie, il devra néanmoins tout faire pour empêcher un terrible futur que lui seul peut prédire.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-13T22:12:00+00:00",
+      "stop": "2026-12-14T00:41:00+00:00",
+      "channel": "Tipik",
+      "title": "Gone Girl",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "matched_director": "David Fincher",
+      "actors": [
+        "Ben Affleck",
+        "Tyler Perry",
+        "Neil Patrick Harris",
+        "Carrie Coon",
+        "Lisa Banes",
+        "Missi Pyle"
+      ],
+      "description": "Amy et Nick sont amoureux et incarnent le couple parfait. Le jour de leur cinquième anniversaire de mariage, Amy disparaît et leur maison est mise à sac. Rapidement, la police considère Nick comme suspect. Chaque élément de leur vie intime est passé au peigne fin et très vite ils se mettent à prendre une nouvelle signification, devenant, aux yeux des forces de l'ordre, autant de preuves que leur relation allait mal. Celui‐ci décide, de son côté, de tout faire pour savoir ce qui est arrivé à Amy et découvre qu'elle lui dissimulait beaucoup de choses.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-13T23:05:00+00:00",
+      "stop": "2026-12-14T02:12:00+00:00",
+      "channel": "TF1",
+      "title": "Oppenheimer",
+      "subtitle": "",
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "matched_director": "Christopher Nolan",
+      "actors": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Robert Downey Jr.",
+        "Matt Damon",
+        "Alden Ehrenreich",
+        "Scott Grimes"
+      ],
+      "description": "En 1942, convaincus que l'Allemagne nazie est en train de développer une arme nucléaire, les États-Unis initient, dans le plus grand secret, le \"Projet Manhattan\" destiné à mettre au point la première bombe atomique de l'histoire. Pour piloter ce dispositif, le gouvernement engage J. Robert Oppenheimer, brillant physicien, qui sera bientôt surnommé \"le père de la bombe atomique\". C'est dans le laboratoire ultra-secret de Los Alamos, au cœur du désert du Nouveau-Mexique, que le scientifique et son équipe mettent au point une arme révolutionnaire dont les conséquences, vertigineuses, continuent de peser sur le monde actuel...",
+      "category": "Biography"
     }
   ]
 }
