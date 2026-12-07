@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:26:02.594451+00:00",
-  "window_start": "2026-12-06",
-  "window_end": "2026-12-13",
+  "generated_at": "2026-12-07T17:06:45.982264+00:00",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -51,27 +51,6 @@
   ],
   "count": 9,
   "programmes": [
-    {
-      "start": "2026-12-06T20:00:00+00:00",
-      "stop": "2026-12-06T22:20:00+00:00",
-      "channel": "Arte",
-      "title": "Inception",
-      "subtitle": "",
-      "directors": [
-        "Christopher Nolan"
-      ],
-      "matched_director": "Christopher Nolan",
-      "actors": [
-        "Leonardo DiCaprio",
-        "Joseph Gordon-Levitt",
-        "Elliot Page",
-        "Tom Hardy",
-        "Ken Watanabe",
-        "Dileep Rao"
-      ],
-      "description": "Dom Cobb est un voleur capable de s'approprier les secrets des individus en s'infiltrant dans leurs esprits au moment où ils rêvent. Ce talent exceptionnel lui vaut d'être très recherché dans le monde de l'espionnage industriel. Pour avoir une chance de retrouver une vie normale, il doit accomplir une ultime mission, l'inception. Au lieu de voler un rêve, cette fois, Cobb va devoir implanter une idée dans un esprit. Cobb se voit offrir une chance de rédemption, une dernière tentative pourrait lui redonner son ancienne vie mais il doit tenter l'impossible. Au lieu d'un parfait cambriolage, Cobb et son équipe de spécialistes doivent implanter une idée plutôt que de la dérober. S'ils y parviennent, cela pourrait être le crime parfait.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-07T21:31:00+00:00",
       "stop": "2026-12-07T23:31:00+00:00",
@@ -237,6 +216,27 @@
       ],
       "description": "En 1942, convaincus que l'Allemagne nazie est en train de développer une arme nucléaire, les États-Unis initient, dans le plus grand secret, le \"Projet Manhattan\" destiné à mettre au point la première bombe atomique de l'histoire. Pour piloter ce dispositif, le gouvernement engage J. Robert Oppenheimer, brillant physicien, qui sera bientôt surnommé \"le père de la bombe atomique\". C'est dans le laboratoire ultra-secret de Los Alamos, au cœur du désert du Nouveau-Mexique, que le scientifique et son équipe mettent au point une arme révolutionnaire dont les conséquences, vertigineuses, continuent de peser sur le monde actuel...",
       "category": "Biography"
+    },
+    {
+      "start": "2026-12-14T19:35:00+00:00",
+      "stop": "2026-12-14T21:35:00+00:00",
+      "channel": "VTM 4",
+      "title": "Beverly Hills Cop III",
+      "subtitle": "",
+      "directors": [
+        "John Landis"
+      ],
+      "matched_director": "John Landis",
+      "actors": [
+        "Eddie Murphy",
+        "Judge Reinhold",
+        "Hector Elizondo",
+        "Timothy Carhart",
+        "John Saxon",
+        "Theresa Randle"
+      ],
+      "description": "Detective Axel Foley ontdekt tijdens een onderzoek naar een autodiefstal toevallig een veel grotere zaak: dezelfde mannen die eerder zijn baas neergeschoten, blijken hun criminele plannen vanuit een attractiepark in Los Angeles te runnen. Amerikaanse actiekomedie",
+      "category": "Comedy"
     }
   ]
 }
