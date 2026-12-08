@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T22:05:33.576292+00:00",
-  "window_start": "2026-12-07",
+  "generated_at": "2026-12-08T16:48:26.425001+00:00",
+  "window_start": "2026-12-09",
   "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
@@ -49,28 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 9,
+  "count": 8,
   "programmes": [
-    {
-      "start": "2026-12-07T21:31:00+00:00",
-      "stop": "2026-12-07T23:31:00+00:00",
-      "channel": "Action",
-      "title": "The Covenant : Mission en Afghanistan",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Jake Gyllenhaal",
-        "Dar Salim",
-        "Sean Sagar",
-        "Jason Wong",
-        "Rhys Yates"
-      ],
-      "description": "Lorsque son unité est attaquée par des combattants talibans au cours de la recherche d'un dépôt de munitions, le sergent de l'US Army, John Kinley (Jake Gyllenhaal) est gravement blessé. Les talibans à leurs trousses, l'interprète afghan Ahmed (Dar Salim) risque sa propre vie pour le transporter, en terrain hostile, afin de le sauver. Le voyage des deux hommes ne fait que commencer.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-09T00:55:00+00:00",
       "stop": "2026-12-09T02:45:00+00:00",
@@ -130,7 +110,7 @@
         "Joseph Quinn",
         "Fred Hechinger"
       ],
-      "description": "After his home is conquered by the tyrannical emperors who now lead Rome, Lucius is forced to enter the Colosseum and must look to his past to find strength to return the glory of Rome to its people. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
+      "description": "A prisoner of war turned gladiator becomes embroiled in the corruption and scheming at the heart of the Roman Empire. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
       "category": "Action"
     },
     {
@@ -156,7 +136,7 @@
     },
     {
       "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:05:00+00:00",
+      "stop": "2026-12-13T23:06:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -177,7 +157,7 @@
     },
     {
       "start": "2026-12-13T22:12:00+00:00",
-      "stop": "2026-12-14T00:41:00+00:00",
+      "stop": "2026-12-14T00:44:00+00:00",
       "channel": "Tipik",
       "title": "Gone Girl",
       "subtitle": "",
@@ -197,7 +177,7 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-13T23:05:00+00:00",
+      "start": "2026-12-13T23:06:00+00:00",
       "stop": "2026-12-14T02:12:00+00:00",
       "channel": "TF1",
       "title": "Oppenheimer",
