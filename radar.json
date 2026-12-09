@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:48:41.503291+00:00",
+  "generated_at": "2026-12-09T19:01:05.302366+00:00",
   "window_start": "2026-12-09",
   "window_end": "2026-12-14",
   "source": "Pickx via iptv-org/epg",
@@ -136,7 +136,7 @@
     },
     {
       "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:06:00+00:00",
+      "stop": "2026-12-13T23:07:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -156,8 +156,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-13T22:12:00+00:00",
-      "stop": "2026-12-14T00:44:00+00:00",
+      "start": "2026-12-13T22:15:00+00:00",
+      "stop": "2026-12-14T00:47:00+00:00",
       "channel": "Tipik",
       "title": "Gone Girl",
       "subtitle": "",
@@ -177,8 +177,8 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-13T23:06:00+00:00",
-      "stop": "2026-12-14T02:12:00+00:00",
+      "start": "2026-12-13T23:07:00+00:00",
+      "stop": "2026-12-14T02:15:00+00:00",
       "channel": "TF1",
       "title": "Oppenheimer",
       "subtitle": "",
