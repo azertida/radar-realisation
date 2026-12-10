@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T23:40:39.899411+00:00",
-  "window_start": "2026-12-09",
-  "window_end": "2026-12-14",
+  "generated_at": "2026-12-10T20:56:42.762135+00:00",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-17",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,49 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 8,
+  "count": 7,
   "programmes": [
-    {
-      "start": "2026-12-09T00:55:00+00:00",
-      "stop": "2026-12-09T02:45:00+00:00",
-      "channel": "Arte",
-      "title": "Fedora",
-      "subtitle": "",
-      "directors": [
-        "Billy Wilder"
-      ],
-      "matched_director": "Billy Wilder",
-      "actors": [
-        "Marthe Keller",
-        "William Holden",
-        "Jose Ferrer",
-        "Hildegard Knef",
-        "Frances Sternhagen",
-        "Mario Adorf"
-      ],
-      "description": "Barry «Dutch» Detweiler, producteur de cinéma indépendant, a dans l'idée de porter à l'écran le personnage d'Anna Karénine. Pour lui, la seule comédienne susceptible d'endosser le rôle et de convaincre les financeurs est Fedora, une star qui a quitté le devant de l'affiche depuis longtemps pour se retirer à Corfou. Detweiler se rend sur l'île, mais une fois sur place, il rencontre de grandes difficultés pour obtenir un entretien avec Fedora. Les proches de l'actrice lui font barrage, notamment le docteur Vando, connu pour avoir élaboré le miraculeux sérum de jouvence dont la vedette a bénéficié pour conserver une éternelle jeunesse...",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-09T11:06:00+00:00",
-      "stop": "2026-12-09T13:06:00+00:00",
-      "channel": "Action",
-      "title": "The Covenant : Mission en Afghanistan",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Jake Gyllenhaal",
-        "Dar Salim",
-        "Sean Sagar",
-        "Jason Wong",
-        "Rhys Yates"
-      ],
-      "description": "Lorsque son unité est attaquée par des combattants talibans au cours de la recherche d'un dépôt de munitions, le sergent de l'US Army, John Kinley (Jake Gyllenhaal) est gravement blessé. Les talibans à leurs trousses, l'interprète afghan Ahmed (Dar Salim) risque sa propre vie pour le transporter, en terrain hostile, afin de le sauver. Le voyage des deux hommes ne fait que commencer.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-11T21:00:00+00:00",
       "stop": "2026-12-11T23:15:00+00:00",
@@ -135,8 +94,8 @@
       "category": "War"
     },
     {
-      "start": "2026-12-13T20:15:00+00:00",
-      "stop": "2026-12-13T23:07:00+00:00",
+      "start": "2026-12-13T20:13:00+00:00",
+      "stop": "2026-12-13T23:06:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
@@ -177,8 +136,8 @@
       "category": "Drama"
     },
     {
-      "start": "2026-12-13T23:07:00+00:00",
-      "stop": "2026-12-14T02:15:00+00:00",
+      "start": "2026-12-13T23:06:00+00:00",
+      "stop": "2026-12-14T02:14:00+00:00",
       "channel": "TF1",
       "title": "Oppenheimer",
       "subtitle": "",
@@ -217,6 +176,27 @@
       ],
       "description": "Detective Axel Foley ontdekt tijdens een onderzoek naar een autodiefstal toevallig een veel grotere zaak: dezelfde mannen die eerder zijn baas neergeschoten, blijken hun criminele plannen vanuit een attractiepark in Los Angeles te runnen. Amerikaanse actiekomedie",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-17T20:00:00+00:00",
+      "stop": "2026-12-17T22:05:00+00:00",
+      "channel": "France 4",
+      "title": "Incendies",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "matched_director": "Denis Villeneuve",
+      "actors": [
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Abdelghafour Elaaziz",
+        "Allen Altman"
+      ],
+      "description": "Des jumeaux découvrent le passé tragique de leur mère, suite à son décès. À la lecture du testament, Jeanne et Simon reçoivent deux enveloppes, l'une pour leur père qu'ils croyaient mort, l'autre pour un frère dont ils ignoraient l'existence. Jeanne décide de partir au Moyen-Orient, sur les traces d'un passé énigmatique. Simon n'est pas vraiment intéressé, mais par amour pour sa soeur il participe au voyage. Elle décide immédiatement de partir au Moyen Orient exhumer le passé de cette famille dont elle ne sait presque rien... Simon, lui, n'a que faire des caprices posthumes de cette mère qui s'est toujours montrée distante. Mais son amour pour sa sœur jumelle le poussera bientôt à rejoindre Jeanne et à sillonner avec elle le pays de leurs ancêtres sur la piste d'une mère bien loin de celle qu'ils ont connue.",
+      "category": "Drama"
     }
   ]
 }
