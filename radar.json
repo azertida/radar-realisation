@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T01:57:10.337076+00:00",
+  "generated_at": "2026-12-11T22:01:11.868519+00:00",
   "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 7,
+  "count": 9,
   "programmes": [
     {
       "start": "2026-12-11T21:00:00+00:00",
@@ -115,8 +115,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-13T22:15:00+00:00",
-      "stop": "2026-12-14T00:47:00+00:00",
+      "start": "2026-12-13T22:22:00+00:00",
+      "stop": "2026-12-14T00:43:00+00:00",
       "channel": "Tipik",
       "title": "Gone Girl",
       "subtitle": "",
@@ -197,6 +197,48 @@
       ],
       "description": "Des jumeaux découvrent le passé tragique de leur mère, suite à son décès. À la lecture du testament, Jeanne et Simon reçoivent deux enveloppes, l'une pour leur père qu'ils croyaient mort, l'autre pour un frère dont ils ignoraient l'existence. Jeanne décide de partir au Moyen-Orient, sur les traces d'un passé énigmatique. Simon n'est pas vraiment intéressé, mais par amour pour sa soeur il participe au voyage. Elle décide immédiatement de partir au Moyen Orient exhumer le passé de cette famille dont elle ne sait presque rien... Simon, lui, n'a que faire des caprices posthumes de cette mère qui s'est toujours montrée distante. Mais son amour pour sa sœur jumelle le poussera bientôt à rejoindre Jeanne et à sillonner avec elle le pays de leurs ancêtres sur la piste d'une mère bien loin de celle qu'ils ont connue.",
       "category": "Drama"
+    },
+    {
+      "start": "2026-12-18T19:50:00+00:00",
+      "stop": "2026-12-18T22:24:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "matched_director": "David Fincher",
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-18T20:05:00+00:00",
+      "stop": "2026-12-18T21:35:00+00:00",
+      "channel": "VRT 1",
+      "title": "When Harry Met Sally...",
+      "subtitle": "",
+      "directors": [
+        "Rob Reiner"
+      ],
+      "matched_director": "Rob Reiner",
+      "actors": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher",
+        "Bruno Kirby",
+        "Steven Ford",
+        "Lisa Jane Persky"
+      ],
+      "description": "Harry en Sally ontmoetten elkaar wanneer zij hem een ritje geeft naar New York nadat ze allebei geslaagd zijn. Ze gaan allebei het leven door zoekende naar de juiste partner ook zien ze elkaar af en toe.",
+      "category": "Comedy"
     }
   ]
 }
