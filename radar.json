@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T00:28:57.209897+00:00",
+  "generated_at": "2026-12-13T19:59:20.102022+00:00",
   "window_start": "2026-12-13",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 11,
+  "count": 12,
   "programmes": [
     {
       "start": "2026-12-13T12:30:00+00:00",
@@ -280,6 +280,27 @@
         "George Gaynes"
       ],
       "description": "Une école de police ouverte à tous candidats sans qualifications particulières accueille bientôt le turbulent Carey Mahoney. Un individu qui fera tout pour s'en faire renvoyer avec l'aide de ses camarades tout aussi farfelus.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-20T12:30:00+00:00",
+      "stop": "2026-12-20T14:45:00+00:00",
+      "channel": "Arte",
+      "title": "Quand la Panthère Rose s'emmêle",
+      "subtitle": "",
+      "directors": [
+        "Blake Edwards"
+      ],
+      "matched_director": "Blake Edwards",
+      "actors": [
+        "Peter Sellers",
+        "Herbert Lom",
+        "Colin Blakely",
+        "Leonard Rossiter",
+        "Lesley-Anne Down",
+        "Burt Kwouk"
+      ],
+      "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
       "category": "Comedy"
     }
   ]
