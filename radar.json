@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:59:20.102022+00:00",
+  "generated_at": "2026-12-14T00:04:44.655016+00:00",
   "window_start": "2026-12-13",
   "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
@@ -49,50 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 12,
+  "count": 10,
   "programmes": [
-    {
-      "start": "2026-12-13T12:30:00+00:00",
-      "stop": "2026-12-13T14:10:00+00:00",
-      "channel": "Arte",
-      "title": "Dunkerque",
-      "subtitle": "",
-      "directors": [
-        "Christopher Nolan"
-      ],
-      "matched_director": "Christopher Nolan",
-      "actors": [
-        "Fionn Whitehead",
-        "Damien Bonnard",
-        "Aneurin Barnard",
-        "Tom Hardy",
-        "Tom Glynn-Carney",
-        "Jack Lowden"
-      ],
-      "description": "Mai 1940, alors que la Seconde Guerre mondiale fait rage, les nazis encerclent Dunkerque et exigent que les alliés déposent leurs armes. De l'autre côté de la Manche, une gigantesque opération militaire s'organise pour venir en aide aux 400 000 soldats britanniques, français et belges pris au piège dans la ville portuaire. Et, alors que tout espoir semble perdu pour les infortunés, le miracle se produit. Parmi eux, un père et son fils déterminés à se rendre à destination malgré les nombreux bombardements et les recommandations contraires d'un soldat traumatisé repêché en cours de route.",
-      "category": "War"
-    },
-    {
-      "start": "2026-12-13T20:13:00+00:00",
-      "stop": "2026-12-13T23:06:00+00:00",
-      "channel": "TF1",
-      "title": "Dune: Deuxième partie",
-      "subtitle": "",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "matched_director": "Denis Villeneuve",
-      "actors": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler"
-      ],
-      "description": "Paul Atréides se rallie à Chani et aux Fremen tout en préparant sa revanche contre ceux qui ont détruit sa famille. Alors qu'il doit faire un choix entre l'amour de sa vie et le destin de la galaxie, il devra néanmoins tout faire pour empêcher un terrible futur que lui seul peut prédire.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-13T22:22:00+00:00",
       "stop": "2026-12-14T00:43:00+00:00",
