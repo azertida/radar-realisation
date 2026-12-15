@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:47:23.708603+00:00",
-  "window_start": "2026-12-13",
-  "window_end": "2026-12-21",
+  "generated_at": "2026-12-15T05:35:57.444927+00:00",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-22",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,71 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 12,
+  "count": 10,
   "programmes": [
-    {
-      "start": "2026-12-13T22:18:00+00:00",
-      "stop": "2026-12-14T00:41:00+00:00",
-      "channel": "Tipik",
-      "title": "Gone Girl",
-      "subtitle": "",
-      "directors": [
-        "David Fincher"
-      ],
-      "matched_director": "David Fincher",
-      "actors": [
-        "Ben Affleck",
-        "Tyler Perry",
-        "Neil Patrick Harris",
-        "Carrie Coon",
-        "Lisa Banes",
-        "Missi Pyle"
-      ],
-      "description": "Amy et Nick sont amoureux et incarnent le couple parfait. Le jour de leur cinquième anniversaire de mariage, Amy disparaît et leur maison est mise à sac. Rapidement, la police considère Nick comme suspect. Chaque élément de leur vie intime est passé au peigne fin et très vite ils se mettent à prendre une nouvelle signification, devenant, aux yeux des forces de l'ordre, autant de preuves que leur relation allait mal. Celui‐ci décide, de son côté, de tout faire pour savoir ce qui est arrivé à Amy et découvre qu'elle lui dissimulait beaucoup de choses.",
-      "category": "Drama"
-    },
-    {
-      "start": "2026-12-13T23:08:00+00:00",
-      "stop": "2026-12-14T02:18:00+00:00",
-      "channel": "TF1",
-      "title": "Oppenheimer",
-      "subtitle": "",
-      "directors": [
-        "Christopher Nolan"
-      ],
-      "matched_director": "Christopher Nolan",
-      "actors": [
-        "Cillian Murphy",
-        "Emily Blunt",
-        "Robert Downey Jr.",
-        "Matt Damon",
-        "Alden Ehrenreich",
-        "Scott Grimes"
-      ],
-      "description": "En 1942, convaincus que l'Allemagne nazie est en train de développer une arme nucléaire, les États-Unis initient, dans le plus grand secret, le \"Projet Manhattan\" destiné à mettre au point la première bombe atomique de l'histoire. Pour piloter ce dispositif, le gouvernement engage J. Robert Oppenheimer, brillant physicien, qui sera bientôt surnommé \"le père de la bombe atomique\". C'est dans le laboratoire ultra-secret de Los Alamos, au cœur du désert du Nouveau-Mexique, que le scientifique et son équipe mettent au point une arme révolutionnaire dont les conséquences, vertigineuses, continuent de peser sur le monde actuel...",
-      "category": "Biography"
-    },
-    {
-      "start": "2026-12-14T19:35:00+00:00",
-      "stop": "2026-12-14T21:35:00+00:00",
-      "channel": "VTM 4",
-      "title": "Beverly Hills Cop III",
-      "subtitle": "",
-      "directors": [
-        "John Landis"
-      ],
-      "matched_director": "John Landis",
-      "actors": [
-        "Eddie Murphy",
-        "Judge Reinhold",
-        "Hector Elizondo",
-        "Timothy Carhart",
-        "John Saxon",
-        "Theresa Randle"
-      ],
-      "description": "Detective Axel Foley ontdekt tijdens een onderzoek naar een autodiefstal toevallig een veel grotere zaak: dezelfde mannen die eerder zijn baas neergeschoten, blijken hun criminele plannen vanuit een attractiepark in Los Angeles te runnen. Amerikaanse actiekomedie",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-17T20:00:00+00:00",
       "stop": "2026-12-17T22:05:00+00:00",
@@ -302,6 +239,27 @@
       ],
       "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
       "category": "Western"
+    },
+    {
+      "start": "2026-12-22T19:50:00+00:00",
+      "stop": "2026-12-22T22:20:00+00:00",
+      "channel": "RTL TVI",
+      "title": "Sherlock Holmes",
+      "subtitle": "",
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "matched_director": "Guy Ritchie",
+      "actors": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Rachel McAdams",
+        "Mark Strong",
+        "Eddie Marsan",
+        "Robert Maillet"
+      ],
+      "description": "Le célèbre détective Holmes et son ami le Docteur Watson enquêtent sur Lord Blackwood, un adversaire redoutable déterminé à détruire l'Angleterre. Ce dernier, un génie criminel arrêté pour une série de meurtres, est condamné à la peine capitale. Avant d'être pendu, il prévient Holmes que sa vengeance sera terrible, et qu'il reviendra du royaume des morts. La panique s'empare de la ville... Ses armes: un sens aigu de l'observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable... Mais une menace sans précédent plane aujourd'hui sur Londres – et c'est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l'ennui et la mélancolie. Après qu'une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable: Lord Blackwood. À l'approche de son exécution, ce sinistre adepte de la magie noire annonce qu'il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
+      "category": "Action"
     }
   ]
 }
