@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T03:54:46.607116+00:00",
+  "generated_at": "2026-12-16T16:01:27.444577+00:00",
   "window_start": "2026-12-17",
-  "window_end": "2026-12-22",
+  "window_end": "2026-12-23",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 10,
+  "count": 12,
   "programmes": [
     {
       "start": "2026-12-17T20:00:00+00:00",
@@ -260,6 +260,48 @@
       ],
       "description": "Le célèbre détective Holmes et son ami le Docteur Watson enquêtent sur Lord Blackwood, un adversaire redoutable déterminé à détruire l'Angleterre. Ce dernier, un génie criminel arrêté pour une série de meurtres, est condamné à la peine capitale. Avant d'être pendu, il prévient Holmes que sa vengeance sera terrible, et qu'il reviendra du royaume des morts. La panique s'empare de la ville... Ses armes: un sens aigu de l'observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable... Mais une menace sans précédent plane aujourd'hui sur Londres – et c'est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l'ennui et la mélancolie. Après qu'une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable: Lord Blackwood. À l'approche de son exécution, ce sinistre adepte de la magie noire annonce qu'il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-23T12:35:00+00:00",
+      "stop": "2026-12-23T14:50:00+00:00",
+      "channel": "Arte",
+      "title": "Rio Bravo",
+      "subtitle": "",
+      "directors": [
+        "Howard Hawks"
+      ],
+      "matched_director": "Howard Hawks",
+      "actors": [
+        "John Wayne",
+        "Dean Martin",
+        "Ricky Nelson",
+        "Angie Dickinson",
+        "Walter Brennan",
+        "Ward Bond"
+      ],
+      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T22:55:00+00:00",
+      "stop": "2026-12-24T00:35:00+00:00",
+      "channel": "Arte",
+      "title": "Quand la Panthère Rose s'emmêle",
+      "subtitle": "",
+      "directors": [
+        "Blake Edwards"
+      ],
+      "matched_director": "Blake Edwards",
+      "actors": [
+        "Peter Sellers",
+        "Herbert Lom",
+        "Colin Blakely",
+        "Leonard Rossiter",
+        "Lesley-Anne Down",
+        "Burt Kwouk"
+      ],
+      "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
+      "category": "Comedy"
     }
   ]
 }
