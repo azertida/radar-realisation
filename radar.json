@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T19:06:25.291609+00:00",
+  "generated_at": "2026-12-17T11:43:48.124173+00:00",
   "window_start": "2026-12-17",
-  "window_end": "2026-12-23",
+  "window_end": "2026-12-24",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 12,
+  "count": 13,
   "programmes": [
     {
       "start": "2026-12-17T20:00:00+00:00",
@@ -158,7 +158,7 @@
     },
     {
       "start": "2026-12-19T19:50:00+00:00",
-      "stop": "2026-12-19T21:33:00+00:00",
+      "stop": "2026-12-19T21:35:00+00:00",
       "channel": "Tipik",
       "title": "Police Academy",
       "subtitle": "",
@@ -302,6 +302,27 @@
       ],
       "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-24T12:55:00+00:00",
+      "stop": "2026-12-24T14:45:00+00:00",
+      "channel": "France 3",
+      "title": "Les tribulations d'un Chinois en Chine",
+      "subtitle": "",
+      "directors": [
+        "Philippe de Broca"
+      ],
+      "matched_director": "Philippe de Broca",
+      "actors": [
+        "Jean-Paul Belmondo",
+        "Ursula Andress",
+        "Valery Inkijinoff",
+        "Jess Hahn",
+        "Jean Rochefort",
+        "Paul Preboist"
+      ],
+      "description": "Arthur, jeune milliardaire blasé, semble s'ennuyer, mais se retrouve ruiné sur un coup du destin. Son précepteur lui conseille de prendre une assurance vie au profit de sa fiancée et de lui même. Arthur va être victime de nombreuses tentatives de meurtre, et en oublie sa déprime.",
+      "category": "Romance"
     }
   ]
 }
