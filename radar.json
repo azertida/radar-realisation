@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:20:22.544633+00:00",
-  "window_start": "2026-12-17",
+  "generated_at": "2026-12-18T11:24:41.290094+00:00",
+  "window_start": "2026-12-18",
   "window_end": "2026-12-24",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
@@ -49,29 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 13,
+  "count": 12,
   "programmes": [
-    {
-      "start": "2026-12-17T20:00:00+00:00",
-      "stop": "2026-12-17T22:05:00+00:00",
-      "channel": "France 4",
-      "title": "Incendies",
-      "subtitle": "",
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "matched_director": "Denis Villeneuve",
-      "actors": [
-        "Lubna Azabal",
-        "Mélissa Désormeaux-Poulin",
-        "Maxim Gaudette",
-        "Rémy Girard",
-        "Abdelghafour Elaaziz",
-        "Allen Altman"
-      ],
-      "description": "Des jumeaux découvrent le passé tragique de leur mère, suite à son décès. À la lecture du testament, Jeanne et Simon reçoivent deux enveloppes, l'une pour leur père qu'ils croyaient mort, l'autre pour un frère dont ils ignoraient l'existence. Jeanne décide de partir au Moyen-Orient, sur les traces d'un passé énigmatique. Simon n'est pas vraiment intéressé, mais par amour pour sa soeur il participe au voyage. Elle décide immédiatement de partir au Moyen Orient exhumer le passé de cette famille dont elle ne sait presque rien... Simon, lui, n'a que faire des caprices posthumes de cette mère qui s'est toujours montrée distante. Mais son amour pour sa sœur jumelle le poussera bientôt à rejoindre Jeanne et à sillonner avec elle le pays de leurs ancêtres sur la piste d'une mère bien loin de celle qu'ils ont connue.",
-      "category": "Drama"
-    },
     {
       "start": "2026-12-18T19:50:00+00:00",
       "stop": "2026-12-18T22:24:00+00:00",
