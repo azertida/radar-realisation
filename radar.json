@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:49:37.356829+00:00",
+  "generated_at": "2026-12-19T14:35:02.214586+00:00",
   "window_start": "2026-12-19",
   "window_end": "2026-12-26",
   "source": "Pickx via iptv-org/epg",
@@ -74,7 +74,7 @@
     },
     {
       "start": "2026-12-19T19:20:00+00:00",
-      "stop": "2026-12-19T21:35:00+00:00",
+      "stop": "2026-12-19T21:43:00+00:00",
       "channel": "AB3",
       "title": "Seul sur Mars",
       "subtitle": "",
