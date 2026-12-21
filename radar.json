@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T14:47:17.558244+00:00",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-27",
+  "generated_at": "2026-12-21T13:04:54.632752+00:00",
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-28",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,29 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 11,
+  "count": 12,
   "programmes": [
-    {
-      "start": "2026-12-20T12:30:00+00:00",
-      "stop": "2026-12-20T14:45:00+00:00",
-      "channel": "Arte",
-      "title": "Quand la Panthère Rose s'emmêle",
-      "subtitle": "",
-      "directors": [
-        "Blake Edwards"
-      ],
-      "matched_director": "Blake Edwards",
-      "actors": [
-        "Peter Sellers",
-        "Herbert Lom",
-        "Colin Blakely",
-        "Leonard Rossiter",
-        "Lesley-Anne Down",
-        "Burt Kwouk"
-      ],
-      "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
-      "category": "Comedy"
-    },
     {
       "start": "2026-12-21T12:30:00+00:00",
       "stop": "2026-12-21T14:50:00+00:00",
@@ -281,6 +260,49 @@
       ],
       "description": "Le célèbre détective Holmes et son ami le Docteur Watson enquêtent sur Lord Blackwood, un adversaire redoutable déterminé à détruire l'Angleterre. Ce dernier, un génie criminel arrêté pour une série de meurtres, est condamné à la peine capitale. Avant d'être pendu, il prévient Holmes que sa vengeance sera terrible, et qu'il reviendra du royaume des morts. La panique s'empare de la ville... Ses armes: un sens aigu de l'observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable... Mais une menace sans précédent plane aujourd'hui sur Londres – et c'est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l'ennui et la mélancolie. Après qu'une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable: Lord Blackwood. À l'approche de son exécution, ce sinistre adepte de la magie noire annonce qu'il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
       "category": "Action"
+    },
+    {
+      "start": "2026-12-28T13:52:00+00:00",
+      "stop": "2026-12-28T16:26:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "matched_director": "David Fincher",
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-28T21:50:00+00:00",
+      "stop": "2026-12-28T23:45:00+00:00",
+      "channel": "VTM 3",
+      "title": "Last Christmas",
+      "subtitle": "",
+      "directors": [
+        "Paul Feig",
+        "James Mangold"
+      ],
+      "matched_director": "Paul Feig",
+      "actors": [
+        "Emilia Clarke",
+        "Henry Golding",
+        "Emma Thompson",
+        "Boris Isakovic",
+        "Lucy Miller",
+        "Maxim Baldry"
+      ],
+      "description": "Kate is lange tijd ziek geweest en heeft moeite om haar oude leventje terug op te nemen. Ze houdt van flirten, drinken en schenkt niet veel aandacht meer aan haar gezondheid. Hierdoor komen de relaties met haar vrienden en familieleden op losse schroeven te staan. Maar dan ontmoet ze Tom, een charmante man die alles in een nieuw daglicht plaatst. Tom (Henry Golding) lijkt te mooi om waar te zijn als hij haar leven binnen komt lopen en hij door de muur die Kate om zich heen gebouwd heeft heen lijkt te breken.",
+      "category": "Comedy"
     }
   ]
 }
