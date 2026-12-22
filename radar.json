@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:10:15.478712+00:00",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-28",
+  "generated_at": "2026-12-22T12:45:42.328617+00:00",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-29",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,50 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 12,
+  "count": 14,
   "programmes": [
-    {
-      "start": "2026-12-21T12:30:00+00:00",
-      "stop": "2026-12-21T14:50:00+00:00",
-      "channel": "Arte",
-      "title": "Inception",
-      "subtitle": "",
-      "directors": [
-        "Christopher Nolan"
-      ],
-      "matched_director": "Christopher Nolan",
-      "actors": [
-        "Leonardo DiCaprio",
-        "Joseph Gordon-Levitt",
-        "Elliot Page",
-        "Tom Hardy",
-        "Ken Watanabe",
-        "Dileep Rao"
-      ],
-      "description": "Dom Cobb est un voleur capable de s'approprier les secrets des individus en s'infiltrant dans leurs esprits au moment où ils rêvent. Ce talent exceptionnel lui vaut d'être très recherché dans le monde de l'espionnage industriel. Pour avoir une chance de retrouver une vie normale, il doit accomplir une ultime mission, l'inception. Au lieu de voler un rêve, cette fois, Cobb va devoir implanter une idée dans un esprit. Cobb se voit offrir une chance de rédemption, une dernière tentative pourrait lui redonner son ancienne vie mais il doit tenter l'impossible. Au lieu d'un parfait cambriolage, Cobb et son équipe de spécialistes doivent implanter une idée plutôt que de la dérober. S'ils y parviennent, cela pourrait être le crime parfait.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-21T19:55:00+00:00",
-      "stop": "2026-12-21T22:15:00+00:00",
-      "channel": "Arte",
-      "title": "Rio Bravo",
-      "subtitle": "",
-      "directors": [
-        "Howard Hawks"
-      ],
-      "matched_director": "Howard Hawks",
-      "actors": [
-        "John Wayne",
-        "Dean Martin",
-        "Ricky Nelson",
-        "Angie Dickinson",
-        "Walter Brennan",
-        "Ward Bond"
-      ],
-      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
-      "category": "Western"
-    },
     {
       "start": "2026-12-22T19:50:00+00:00",
       "stop": "2026-12-22T22:15:00+00:00",
@@ -137,7 +95,7 @@
     },
     {
       "start": "2026-12-23T22:55:00+00:00",
-      "stop": "2026-12-24T00:35:00+00:00",
+      "stop": "2026-12-24T00:40:00+00:00",
       "channel": "Arte",
       "title": "Quand la Panthère Rose s'emmêle",
       "subtitle": "",
@@ -303,6 +261,91 @@
       ],
       "description": "Kate is lange tijd ziek geweest en heeft moeite om haar oude leventje terug op te nemen. Ze houdt van flirten, drinken en schenkt niet veel aandacht meer aan haar gezondheid. Hierdoor komen de relaties met haar vrienden en familieleden op losse schroeven te staan. Maar dan ontmoet ze Tom, een charmante man die alles in een nieuw daglicht plaatst. Tom (Henry Golding) lijkt te mooi om waar te zijn als hij haar leven binnen komt lopen en hij door de muur die Kate om zich heen gebouwd heeft heen lijkt te breken.",
       "category": "Comedy"
+    },
+    {
+      "start": "2026-12-28T22:10:00+00:00",
+      "stop": "2026-12-28T23:55:00+00:00",
+      "channel": "RAI Uno",
+      "title": "Insonnia d'amore",
+      "subtitle": "",
+      "directors": [
+        "Nora Ephron",
+        "Gary Foster"
+      ],
+      "matched_director": "Nora Ephron",
+      "actors": [
+        "Tom Hanks",
+        "Meg Ryan",
+        "Ross Malinger",
+        "Rita Wilson",
+        "Bill Pullman",
+        "Rob Reiner"
+      ],
+      "description": "Annie è una giornalista e vive a Baltimora. Sam è un architetto di Seattle, che non riesce a darsi pace per la morte della moglie, avvenuta quasi due anni prima. Suo figlio Jonah vorrebbe fare qualcosa per alleviare la sofferenza del padre. Telefona quindi a un programma radiofonico, rivelando che il suo più grande desiderio è vedere di nuovo felice il padre con una donna in grado di fargli dimenticare la moglie... Dopo varie vicende ci si ritroverà tutti a New York in cima all'Empire State Building, il giorno di San Valentino.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-29T08:35:00+00:00",
+      "stop": "2026-12-29T10:20:00+00:00",
+      "channel": "BBC Two",
+      "title": "Double Indemnity",
+      "subtitle": "",
+      "directors": [
+        "Billy Wilder"
+      ],
+      "matched_director": "Billy Wilder",
+      "actors": [
+        "Barbara Stanwyck",
+        "Fred MacMurray",
+        "Edward G. Robinson",
+        "Porter Hall",
+        "Jean Heather",
+        "Tom Powers"
+      ],
+      "description": "An insurance salesman is seduced by a conniving woman into a scheme to murder her husband and make it look like an accident in order to collect his impressive life insurance policy. Robinson) looks into the case, and gradually begins to uncover the sinister truth.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-29T12:35:00+00:00",
+      "stop": "2026-12-29T14:55:00+00:00",
+      "channel": "Arte",
+      "title": "Inception",
+      "subtitle": "",
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "matched_director": "Christopher Nolan",
+      "actors": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page",
+        "Tom Hardy",
+        "Ken Watanabe",
+        "Dileep Rao"
+      ],
+      "description": "Dom Cobb est un voleur capable de s'approprier les secrets des individus en s'infiltrant dans leurs esprits au moment où ils rêvent. Ce talent exceptionnel lui vaut d'être très recherché dans le monde de l'espionnage industriel. Pour avoir une chance de retrouver une vie normale, il doit accomplir une ultime mission, l'inception. Au lieu de voler un rêve, cette fois, Cobb va devoir implanter une idée dans un esprit. Cobb se voit offrir une chance de rédemption, une dernière tentative pourrait lui redonner son ancienne vie mais il doit tenter l'impossible. Au lieu d'un parfait cambriolage, Cobb et son équipe de spécialistes doivent implanter une idée plutôt que de la dérober. S'ils y parviennent, cela pourrait être le crime parfait.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-29T20:10:00+00:00",
+      "stop": "2026-12-29T22:41:00+00:00",
+      "channel": "RTL TVI",
+      "title": "Sherlock Holmes 2 : Jeu d'ombres",
+      "subtitle": "",
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "matched_director": "Guy Ritchie",
+      "actors": [
+        "Robert Downey Jr.",
+        "Jude Law",
+        "Noomi Rapace",
+        "Rachel McAdams",
+        "Jared Harris",
+        "Stephen Fry"
+      ],
+      "description": "Sherlock Holmes et son fidèle ami le Dr Watson affrontent l'abominable professeur Moriarty, un criminel dont l'intelligence rivalise avec celle du célèbre détective. Des capacités hors norme que ce génie a mises au service du mal... Lorsqu'une série d'attentats et de morts mystérieuses a lieu aux quatre coins de la planète, Sherlock Holmes est le seul à faire le lien entre les événements. Lorsque le prince héritier d'Autriche est retrouvé mort, les preuves, telle qu'interprétées par l'inspecteur Lestrade, pointe le suicide. Sauf que Sherlock Holmes en a lui déduit un assassinat... qui ne pourrait être qu'une seule pièce d'un puzzle plus vaste et de beaucoup plus mauvais augure, conçu par le professeur Moriarty.",
+      "category": "Adventure"
     }
   ]
 }
