@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:06:32.096843+00:00",
-  "window_start": "2026-12-22",
-  "window_end": "2026-12-29",
+  "generated_at": "2026-12-23T12:23:23.097154+00:00",
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-30",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -51,27 +51,6 @@
   ],
   "count": 14,
   "programmes": [
-    {
-      "start": "2026-12-22T19:50:00+00:00",
-      "stop": "2026-12-22T22:15:00+00:00",
-      "channel": "RTL TVI",
-      "title": "Sherlock Holmes",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Robert Downey Jr.",
-        "Jude Law",
-        "Rachel McAdams",
-        "Mark Strong",
-        "Eddie Marsan",
-        "Robert Maillet"
-      ],
-      "description": "Le célèbre détective Holmes et son ami le Docteur Watson enquêtent sur Lord Blackwood, un adversaire redoutable déterminé à détruire l'Angleterre. Ce dernier, un génie criminel arrêté pour une série de meurtres, est condamné à la peine capitale. Avant d'être pendu, il prévient Holmes que sa vengeance sera terrible, et qu'il reviendra du royaume des morts. La panique s'empare de la ville... Ses armes: un sens aigu de l'observation et de la déduction, une érudition et une curiosité tous azimuts ; accessoirement, une droite redoutable... Mais une menace sans précédent plane aujourd'hui sur Londres – et c'est exactement le genre de défi dont notre homme a besoin pour ne pas sombrer dans l'ennui et la mélancolie. Après qu'une série de meurtres rituels a ensanglanté Londres, Holmes et Watson réussissent à intercepter le coupable: Lord Blackwood. À l'approche de son exécution, ce sinistre adepte de la magie noire annonce qu'il reviendra du royaume des morts pour exercer la plus terrible des vengeances.",
-      "category": "Action"
-    },
     {
       "start": "2026-12-23T12:35:00+00:00",
       "stop": "2026-12-23T14:50:00+00:00",
@@ -346,6 +325,27 @@
       ],
       "description": "Sherlock Holmes et son fidèle ami le Dr Watson affrontent l'abominable professeur Moriarty, un criminel dont l'intelligence rivalise avec celle du célèbre détective. Des capacités hors norme que ce génie a mises au service du mal... Lorsqu'une série d'attentats et de morts mystérieuses a lieu aux quatre coins de la planète, Sherlock Holmes est le seul à faire le lien entre les événements. Lorsque le prince héritier d'Autriche est retrouvé mort, les preuves, telle qu'interprétées par l'inspecteur Lestrade, pointe le suicide. Sauf que Sherlock Holmes en a lui déduit un assassinat... qui ne pourrait être qu'une seule pièce d'un puzzle plus vaste et de beaucoup plus mauvais augure, conçu par le professeur Moriarty.",
       "category": "Adventure"
+    },
+    {
+      "start": "2026-12-30T21:44:00+00:00",
+      "stop": "2026-12-31T00:18:00+00:00",
+      "channel": "Action",
+      "title": "Millenium - Les hommes qui n'aimaient pas les femmes",
+      "subtitle": "",
+      "directors": [
+        "David Fincher"
+      ],
+      "matched_director": "David Fincher",
+      "actors": [
+        "Daniel Craig",
+        "Rooney Mara",
+        "Christopher Plummer",
+        "Stellan Skarsgård",
+        "Steven Berkoff",
+        "Robin Wright"
+      ],
+      "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
+      "category": "Thriller"
     }
   ]
 }
