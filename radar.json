@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T15:58:33.951174+00:00",
+  "generated_at": "2026-12-24T12:33:06.145681+00:00",
   "window_start": "2026-12-23",
-  "window_end": "2026-12-30",
+  "window_end": "2026-12-31",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,31 +49,10 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 14,
+  "count": 16,
   "programmes": [
     {
-      "start": "2026-12-23T12:35:00+00:00",
-      "stop": "2026-12-23T14:50:00+00:00",
-      "channel": "Arte",
-      "title": "Rio Bravo",
-      "subtitle": "",
-      "directors": [
-        "Howard Hawks"
-      ],
-      "matched_director": "Howard Hawks",
-      "actors": [
-        "John Wayne",
-        "Dean Martin",
-        "Ricky Nelson",
-        "Angie Dickinson",
-        "Walter Brennan",
-        "Ward Bond"
-      ],
-      "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
-      "category": "Western"
-    },
-    {
-      "start": "2026-12-23T22:55:00+00:00",
+      "start": "2026-12-23T23:30:00+00:00",
       "stop": "2026-12-24T00:40:00+00:00",
       "channel": "Arte",
       "title": "Quand la Panthère Rose s'emmêle",
@@ -346,6 +325,69 @@
       ],
       "description": "Mikael Blomkvist, un journaliste suédois, et la mystérieuse Lisbeth Salander, une jeune génie de l'informatique, enquêtent sur une disparition ayant eu lieu 40 ans plus tôt, à la demande d'un riche industriel. En recherchant Harriet, la petite fille de l'ancien entrepreneur Henrik Vanger, les deux enquêteurs vont mettre à jour les secrets de cette puissante famille. Les recherches prennent une tournure inattendue... Lisbeth Salander, jeune femme rebelle mais enquêtrice exceptionnelle, est chargée de se renseigner sur Blomkvist, ce qui va finalement la conduire à travailler avec lui. Entre la jeune femme perturbée qui se méfie de tout le monde et le journaliste tenace, un lien de confiance fragile va se nouer tandis qu'ils suivent la piste de plusieurs meurtres. Ils se retrouvent bientôt plongés au cœur des secrets et des haines familiales, des scandales financiers et des crimes les plus barbares...fr",
       "category": "Thriller"
+    },
+    {
+      "start": "2026-12-31T14:15:00+00:00",
+      "stop": "2026-12-31T16:05:00+00:00",
+      "channel": "BBC Two",
+      "title": "Rear Window",
+      "subtitle": "",
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "matched_director": "Alfred Hitchcock",
+      "actors": [
+        "James Stewart",
+        "Grace Kelly",
+        "Thelma Ritter",
+        "Wendell Corey",
+        "Raymond Burr",
+        "Judith Evelyn"
+      ],
+      "description": "A man confined to his apartment with a broken leg passes the time by spying on his neighbours. He suspects one of his neighbours of murder and must try to convince non-believers.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-31T14:30:00+00:00",
+      "stop": "2026-12-31T16:15:00+00:00",
+      "channel": "Arte",
+      "title": "Quand la Panthère Rose s'emmêle",
+      "subtitle": "",
+      "directors": [
+        "Blake Edwards"
+      ],
+      "matched_director": "Blake Edwards",
+      "actors": [
+        "Peter Sellers",
+        "Herbert Lom",
+        "Colin Blakely",
+        "Leonard Rossiter",
+        "Lesley-Anne Down",
+        "Burt Kwouk"
+      ],
+      "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-31T22:00:00+00:00",
+      "stop": "2026-12-31T23:30:00+00:00",
+      "channel": "BBC Two",
+      "title": "When Harry Met Sally",
+      "subtitle": "",
+      "directors": [
+        "Rob Reiner"
+      ],
+      "matched_director": "Rob Reiner",
+      "actors": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher",
+        "Bruno Kirby",
+        "Steven Ford",
+        "Lisa Jane Persky"
+      ],
+      "description": "During their travel from Chicago to New York, Harry and Sally debate whether or not sex ruins a friendship between a man and a woman. Eleven years later, and they're still no closer to finding the answer. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
+      "category": "Comedy"
     }
   ]
 }
