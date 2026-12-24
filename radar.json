@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:33:06.145681+00:00",
+  "generated_at": "2026-12-24T15:54:04.392534+00:00",
   "window_start": "2026-12-23",
   "window_end": "2026-12-31",
   "source": "Pickx via iptv-org/epg",
@@ -157,8 +157,8 @@
       "category": "Thriller"
     },
     {
-      "start": "2026-12-27T15:15:00+00:00",
-      "stop": "2026-12-27T17:33:00+00:00",
+      "start": "2026-12-27T15:10:00+00:00",
+      "stop": "2026-12-27T17:27:00+00:00",
       "channel": "RTL TVI",
       "title": "Sherlock Holmes",
       "subtitle": "",
