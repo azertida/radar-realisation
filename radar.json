@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:54:04.392534+00:00",
-  "window_start": "2026-12-23",
-  "window_end": "2026-12-31",
+  "generated_at": "2026-12-25T12:18:25.308771+00:00",
+  "window_start": "2026-12-26",
+  "window_end": "2027-01-01",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,50 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 16,
+  "count": 18,
   "programmes": [
-    {
-      "start": "2026-12-23T23:30:00+00:00",
-      "stop": "2026-12-24T00:40:00+00:00",
-      "channel": "Arte",
-      "title": "Quand la Panthère Rose s'emmêle",
-      "subtitle": "",
-      "directors": [
-        "Blake Edwards"
-      ],
-      "matched_director": "Blake Edwards",
-      "actors": [
-        "Peter Sellers",
-        "Herbert Lom",
-        "Colin Blakely",
-        "Leonard Rossiter",
-        "Lesley-Anne Down",
-        "Burt Kwouk"
-      ],
-      "description": "Traumatisé par la chance de son adjoint Clouseau, l'inspecteur Dreyfus est interné dans un hopital psychiatrique.",
-      "category": "Comedy"
-    },
-    {
-      "start": "2026-12-24T12:55:00+00:00",
-      "stop": "2026-12-24T14:45:00+00:00",
-      "channel": "France 3",
-      "title": "Les tribulations d'un Chinois en Chine",
-      "subtitle": "",
-      "directors": [
-        "Philippe de Broca"
-      ],
-      "matched_director": "Philippe de Broca",
-      "actors": [
-        "Jean-Paul Belmondo",
-        "Ursula Andress",
-        "Valery Inkijinoff",
-        "Jess Hahn",
-        "Jean Rochefort",
-        "Paul Preboist"
-      ],
-      "description": "Arthur, jeune milliardaire blasé, semble s'ennuyer, mais se retrouve ruiné sur un coup du destin. Son précepteur lui conseille de prendre une assurance vie au profit de sa fiancée et de lui même. Arthur va être victime de nombreuses tentatives de meurtre, et en oublie sa déprime.",
-      "category": "Romance"
-    },
     {
       "start": "2026-12-26T17:16:00+00:00",
       "stop": "2026-12-26T19:50:00+00:00",
@@ -388,6 +346,92 @@
       ],
       "description": "During their travel from Chicago to New York, Harry and Sally debate whether or not sex ruins a friendship between a man and a woman. Eleven years later, and they're still no closer to finding the answer. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
       "category": "Comedy"
+    },
+    {
+      "start": "2027-01-01T14:45:00+00:00",
+      "stop": "2027-01-01T16:50:00+00:00",
+      "channel": "BBC Two",
+      "title": "Vertigo",
+      "subtitle": "",
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "matched_director": "Alfred Hitchcock",
+      "actors": [
+        "James Stewart",
+        "Kim Novak",
+        "Barbara Bel Geddes",
+        "Tom Helmore",
+        "Ellen Corby",
+        "Henry Jones"
+      ],
+      "description": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2027-01-01T16:50:00+00:00",
+      "stop": "2027-01-01T19:00:00+00:00",
+      "channel": "BBC Two",
+      "title": "North by Northwest",
+      "subtitle": "",
+      "directors": [
+        "Alfred Hitchcock"
+      ],
+      "matched_director": "Alfred Hitchcock",
+      "actors": [
+        "Cary Grant",
+        "Eva Marie Saint",
+        "James Mason",
+        "Jessie Royce Landis",
+        "Philip Ober",
+        "Martin Landau"
+      ],
+      "description": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2027-01-01T20:00:00+00:00",
+      "stop": "2027-01-01T21:50:00+00:00",
+      "channel": "Arte",
+      "title": "Boulevard du crépuscule",
+      "subtitle": "",
+      "directors": [
+        "Billy Wilder",
+        "Billy Wilder einen sarkastisch-ironischen Blick hinter die schillernden Fassaden des Glamours",
+        "andererseits ist die"
+      ],
+      "matched_director": "Billy Wilder",
+      "actors": [
+        "William Holden",
+        "Gloria Swanson",
+        "Erich von Stroheim",
+        "Nancy Olson",
+        "Fred Clark",
+        "Lloyd Gough"
+      ],
+      "description": "Joe Gillis, un scénariste sans le sou, entre par hasard dans la luxueuse propriété de Norma Desmond, une ancienne gloire du cinéma muet. Celle-ci lui propose de travailler au scénario qui devrait marquer son grand retour à l'écran. Joe accepte et s'installe chez elle, fasciné autant qu'effrayé par son extravagance et sa folie. Lorsque le délire de Norma se transforme en paranoïa, Joe tente de prendre ses distances. Joe accepte, s'installe chez elle, à la fois fasciné et effrayé par ses extravagances et son délire, et devient bientôt son amant. Quand son délire se transforme en paranoïa et qu'elle débarque au milieu des studios Paramount pour convaincre Cecil B. DeMille de tourner à nouveau avec elle, Gillis commence à prendre ses distances...",
+      "category": "Drama"
+    },
+    {
+      "start": "2027-01-01T21:05:00+00:00",
+      "stop": "2027-01-01T22:55:00+00:00",
+      "channel": "BBC Two",
+      "title": "The Ministry of Ungentlemanly Warfare",
+      "subtitle": "",
+      "directors": [
+        "Guy Ritchie"
+      ],
+      "matched_director": "Guy Ritchie",
+      "actors": [
+        "Henry Cavill",
+        "Alan Ritchson",
+        "Alex Pettyfer",
+        "Eiza González",
+        "Babs Olusanmokun",
+        "Cary Elwes"
+      ],
+      "description": "A top secret combat unit of rogues and mavericks goes on a daring mission against the Nazis, ultimately changing the course of WWII and laying the foundation of modern black ops. Henry Cavill, Eiza Gonzalez. The top secret combat unit, composed of a motley crew of rogues and mavericks led by Gus March-Phillipps (Henry Cavill), goes on a daring mission against the Nazis using entirely unconventional and utterly \"ungentlemanly\" fighting techniques. Ultimately, the task force's audacious approach changed the course of the war and laid the foundation for the British SAS and modern black ops warfare.",
+      "category": "Drama"
     }
   ]
 }
