@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:37:03.826145+00:00",
+  "generated_at": "2026-12-29T16:45:13.182392+00:00",
   "window_start": "2026-12-29",
   "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
@@ -94,8 +94,8 @@
       "category": "Action"
     },
     {
-      "start": "2026-12-29T20:10:00+00:00",
-      "stop": "2026-12-29T22:41:00+00:00",
+      "start": "2026-12-29T20:20:00+00:00",
+      "stop": "2026-12-29T22:50:00+00:00",
       "channel": "RTL TVI",
       "title": "Sherlock Holmes 2 : Jeu d'ombres",
       "subtitle": "",
@@ -237,7 +237,7 @@
         "Philip Ober",
         "Martin Landau"
       ],
-      "description": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
+      "description": "Classic, darkly comic Hitchcock thriller in which an adman is pursued both by spies, who mistake him for a double agent, and by the police, who think he is an assassin. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
       "category": "Thriller"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "start": "2027-01-03T14:45:00+00:00",
-      "stop": "2027-01-03T17:09:00+00:00",
+      "stop": "2027-01-03T17:08:00+00:00",
       "channel": "RTL TVI",
       "title": "Sherlock Holmes 2 : Jeu d'ombres",
       "subtitle": "",
@@ -348,8 +348,8 @@
       "category": "Movies"
     },
     {
-      "start": "2027-01-03T22:20:00+00:00",
-      "stop": "2027-01-04T00:58:00+00:00",
+      "start": "2027-01-03T22:23:00+00:00",
+      "stop": "2027-01-04T01:05:00+00:00",
       "channel": "TF1",
       "title": "Dune: Deuxième partie",
       "subtitle": "",
