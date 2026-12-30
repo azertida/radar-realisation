@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T16:45:13.182392+00:00",
-  "window_start": "2026-12-29",
+  "generated_at": "2026-12-30T12:54:12.603648+00:00",
+  "window_start": "2026-12-30",
   "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
@@ -49,71 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 17,
+  "count": 15,
   "programmes": [
-    {
-      "start": "2026-12-29T08:35:00+00:00",
-      "stop": "2026-12-29T10:20:00+00:00",
-      "channel": "BBC Two",
-      "title": "Double Indemnity",
-      "subtitle": "",
-      "directors": [
-        "Billy Wilder"
-      ],
-      "matched_director": "Billy Wilder",
-      "actors": [
-        "Barbara Stanwyck",
-        "Fred MacMurray",
-        "Edward G. Robinson",
-        "Porter Hall",
-        "Jean Heather",
-        "Tom Powers"
-      ],
-      "description": "An insurance salesman is seduced by a conniving woman into a scheme to murder her husband and make it look like an accident in order to collect his impressive life insurance policy. Robinson) looks into the case, and gradually begins to uncover the sinister truth.",
-      "category": "Thriller"
-    },
-    {
-      "start": "2026-12-29T12:35:00+00:00",
-      "stop": "2026-12-29T14:55:00+00:00",
-      "channel": "Arte",
-      "title": "Inception",
-      "subtitle": "",
-      "directors": [
-        "Christopher Nolan"
-      ],
-      "matched_director": "Christopher Nolan",
-      "actors": [
-        "Leonardo DiCaprio",
-        "Joseph Gordon-Levitt",
-        "Elliot Page",
-        "Tom Hardy",
-        "Ken Watanabe",
-        "Dileep Rao"
-      ],
-      "description": "Dom Cobb est un voleur capable de s'approprier les secrets des individus en s'infiltrant dans leurs esprits au moment où ils rêvent. Ce talent exceptionnel lui vaut d'être très recherché dans le monde de l'espionnage industriel. Pour avoir une chance de retrouver une vie normale, il doit accomplir une ultime mission, l'inception. Au lieu de voler un rêve, cette fois, Cobb va devoir implanter une idée dans un esprit. Cobb se voit offrir une chance de rédemption, une dernière tentative pourrait lui redonner son ancienne vie mais il doit tenter l'impossible. Au lieu d'un parfait cambriolage, Cobb et son équipe de spécialistes doivent implanter une idée plutôt que de la dérober. S'ils y parviennent, cela pourrait être le crime parfait.",
-      "category": "Action"
-    },
-    {
-      "start": "2026-12-29T20:20:00+00:00",
-      "stop": "2026-12-29T22:50:00+00:00",
-      "channel": "RTL TVI",
-      "title": "Sherlock Holmes 2 : Jeu d'ombres",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Robert Downey Jr.",
-        "Jude Law",
-        "Noomi Rapace",
-        "Rachel McAdams",
-        "Jared Harris",
-        "Stephen Fry"
-      ],
-      "description": "Sherlock Holmes et son fidèle ami le Dr Watson affrontent l'abominable professeur Moriarty, un criminel dont l'intelligence rivalise avec celle du célèbre détective. Des capacités hors norme que ce génie a mises au service du mal... Lorsqu'une série d'attentats et de morts mystérieuses a lieu aux quatre coins de la planète, Sherlock Holmes est le seul à faire le lien entre les événements. Lorsque le prince héritier d'Autriche est retrouvé mort, les preuves, telle qu'interprétées par l'inspecteur Lestrade, pointe le suicide. Sauf que Sherlock Holmes en a lui déduit un assassinat... qui ne pourrait être qu'une seule pièce d'un puzzle plus vaste et de beaucoup plus mauvais augure, conçu par le professeur Moriarty.",
-      "category": "Adventure"
-    },
     {
       "start": "2026-12-30T21:44:00+00:00",
       "stop": "2026-12-31T00:18:00+00:00",
@@ -366,6 +303,27 @@
         "Austin Butler"
       ],
       "description": "Paul Atréides se rallie à Chani et aux Fremen tout en préparant sa revanche contre ceux qui ont détruit sa famille. Alors qu'il doit faire un choix entre l'amour de sa vie et le destin de la galaxie, il devra néanmoins tout faire pour empêcher un terrible futur que lui seul peut prédire.",
+      "category": "Action"
+    },
+    {
+      "start": "2027-01-03T23:20:00+00:00",
+      "stop": "2027-01-04T01:30:00+00:00",
+      "channel": "BBC One",
+      "title": "Robin Hood",
+      "subtitle": "",
+      "directors": [
+        "Ridley Scott"
+      ],
+      "matched_director": "Ridley Scott",
+      "actors": [
+        "Russell Crowe",
+        "Cate Blanchett",
+        "Max von Sydow",
+        "William Hurt",
+        "Mark Strong",
+        "Oscar Isaac"
+      ],
+      "description": "Follow the travails of the swashbuckling outlaw Robin Hood as he battles baddies galore. And love is in the air when he meets Lady Marion. Lot of action and lot romance! Hoping to earn her hand and salvage the village, Robin assembles a gang whose lethal mercenary skills are matched only by its appetite for life. Together, they begin preying on the indulgent upper class to correct injustices under the sheriff. With their country weakened from decades of war, embattled from the ineffective rule of the new king and vulnerable to insurgencies from within and threats from afar, Robin and his men heed a call to ever greater adventure.",
       "category": "Action"
     },
     {
