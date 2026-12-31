@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:28:21.715392+00:00",
+  "generated_at": "2026-12-31T13:11:53.407573+00:00",
   "window_start": "2026-12-30",
-  "window_end": "2027-01-05",
+  "window_end": "2027-01-07",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,7 +49,7 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 15,
+  "count": 17,
   "programmes": [
     {
       "start": "2026-12-30T21:44:00+00:00",
@@ -368,6 +368,49 @@
       ],
       "description": "Après un meurtre, le shériff John Grant arrête Joe Burdette et l'enferme dans une cellule en attendant l'arrivée du prévôt des États-Unis. La prison est gardée par ses deux adjoints, Dude, un alcoolique et Stumpy, un vieillard estropié. Mais dehors, Nathan Burdette, son frère, et sa bande se réunissent et attendent patiemment le moment favorable pour attaquer la prison et libérer Joe...",
       "category": "Western"
+    },
+    {
+      "start": "2027-01-07T14:05:00+00:00",
+      "stop": "2027-01-07T16:10:00+00:00",
+      "channel": "VTM 3",
+      "title": "Arrival",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve",
+        "Paul Salamoff"
+      ],
+      "matched_director": "Denis Villeneuve",
+      "actors": [
+        "Amy Adams",
+        "Jeremy Renner",
+        "Forest Whitaker",
+        "Michael Stuhlbarg",
+        "Mark O'Brien",
+        "Tzi Ma"
+      ],
+      "description": "Na de invasie van buitenaardse wezens probeert een taalkundige in opdracht van de overheid te achterhalen of de aliens met vredelievende bedoelingen zijn afgezakt naar de aarde. Terwijl ze de geheimzinnige klanken van de wezens probeert te ontcijferen, krijgt ze te maken met bevreemdende flashbacks. Al snel begint duidelijk te worden waarom de aliens zijn geland.",
+      "category": "Sci-Fi"
+    },
+    {
+      "start": "2027-01-07T21:30:00+00:00",
+      "stop": "2027-01-07T23:35:00+00:00",
+      "channel": "France 4",
+      "title": "Incendies",
+      "subtitle": "",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "matched_director": "Denis Villeneuve",
+      "actors": [
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Abdelghafour Elaaziz",
+        "Allen Altman"
+      ],
+      "description": "Des jumeaux découvrent le passé tragique de leur mère, suite à son décès. À la lecture du testament, Jeanne et Simon reçoivent deux enveloppes, l'une pour leur père qu'ils croyaient mort, l'autre pour un frère dont ils ignoraient l'existence. Jeanne décide de partir au Moyen-Orient, sur les traces d'un passé énigmatique. Simon n'est pas vraiment intéressé, mais par amour pour sa soeur il participe au voyage. Elle décide immédiatement de partir au Moyen Orient exhumer le passé de cette famille dont elle ne sait presque rien... Simon, lui, n'a que faire des caprices posthumes de cette mère qui s'est toujours montrée distante. Mais son amour pour sa sœur jumelle le poussera bientôt à rejoindre Jeanne et à sillonner avec elle le pays de leurs ancêtres sur la piste d'une mère bien loin de celle qu'ils ont connue.",
+      "category": "Drama"
     }
   ]
 }
