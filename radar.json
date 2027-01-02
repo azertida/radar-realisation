@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:53:53.026604+00:00",
+  "generated_at": "2027-01-02T12:19:25.397507+00:00",
   "window_start": "2027-01-01",
-  "window_end": "2027-01-08",
+  "window_end": "2027-01-09",
   "source": "Pickx via iptv-org/epg",
   "watchlist_size": 43,
   "watchlist": [
@@ -49,94 +49,8 @@
     "Billy Wilder",
     "Hugh Wilson"
   ],
-  "count": 14,
+  "count": 12,
   "programmes": [
-    {
-      "start": "2027-01-01T14:45:00+00:00",
-      "stop": "2027-01-01T16:50:00+00:00",
-      "channel": "BBC Two",
-      "title": "Vertigo",
-      "subtitle": "",
-      "directors": [
-        "Alfred Hitchcock"
-      ],
-      "matched_director": "Alfred Hitchcock",
-      "actors": [
-        "James Stewart",
-        "Kim Novak",
-        "Barbara Bel Geddes",
-        "Tom Helmore",
-        "Ellen Corby",
-        "Henry Jones"
-      ],
-      "description": "A retired San Francisco detective suffering from acrophobia investigates the strange activities of an old friend's wife, all the while becoming dangerously obsessed with her.",
-      "category": "Thriller"
-    },
-    {
-      "start": "2027-01-01T16:50:00+00:00",
-      "stop": "2027-01-01T19:00:00+00:00",
-      "channel": "BBC Two",
-      "title": "North by Northwest",
-      "subtitle": "",
-      "directors": [
-        "Alfred Hitchcock"
-      ],
-      "matched_director": "Alfred Hitchcock",
-      "actors": [
-        "Cary Grant",
-        "Eva Marie Saint",
-        "James Mason",
-        "Jessie Royce Landis",
-        "Philip Ober",
-        "Martin Landau"
-      ],
-      "description": "Classic, darkly comic Hitchcock thriller in which an adman is pursued both by spies, who mistake him for a double agent, and by the police, who think he is an assassin. Famous for a wild plane attack and a harrowing chase across the faces of Mount Rushmore, this is quintessential Hitchcock.",
-      "category": "Thriller"
-    },
-    {
-      "start": "2027-01-01T20:00:00+00:00",
-      "stop": "2027-01-01T21:50:00+00:00",
-      "channel": "Arte",
-      "title": "Boulevard du crépuscule",
-      "subtitle": "",
-      "directors": [
-        "Billy Wilder",
-        "Billy Wilder einen sarkastisch-ironischen Blick hinter die schillernden Fassaden des Glamours",
-        "andererseits ist die"
-      ],
-      "matched_director": "Billy Wilder",
-      "actors": [
-        "William Holden",
-        "Gloria Swanson",
-        "Erich von Stroheim",
-        "Nancy Olson",
-        "Fred Clark",
-        "Lloyd Gough"
-      ],
-      "description": "Joe Gillis, un scénariste sans le sou, entre par hasard dans la luxueuse propriété de Norma Desmond, une ancienne gloire du cinéma muet. Celle-ci lui propose de travailler au scénario qui devrait marquer son grand retour à l'écran. Joe accepte et s'installe chez elle, fasciné autant qu'effrayé par son extravagance et sa folie. Lorsque le délire de Norma se transforme en paranoïa, Joe tente de prendre ses distances. Joe accepte, s'installe chez elle, à la fois fasciné et effrayé par ses extravagances et son délire, et devient bientôt son amant. Quand son délire se transforme en paranoïa et qu'elle débarque au milieu des studios Paramount pour convaincre Cecil B. DeMille de tourner à nouveau avec elle, Gillis commence à prendre ses distances...",
-      "category": "Drama"
-    },
-    {
-      "start": "2027-01-01T21:05:00+00:00",
-      "stop": "2027-01-01T22:55:00+00:00",
-      "channel": "BBC Two",
-      "title": "The Ministry of Ungentlemanly Warfare",
-      "subtitle": "",
-      "directors": [
-        "Guy Ritchie"
-      ],
-      "matched_director": "Guy Ritchie",
-      "actors": [
-        "Henry Cavill",
-        "Alan Ritchson",
-        "Alex Pettyfer",
-        "Eiza González",
-        "Babs Olusanmokun",
-        "Cary Elwes"
-      ],
-      "description": "A top secret combat unit of rogues and mavericks goes on a daring mission against the Nazis, ultimately changing the course of WWII and laying the foundation of modern black ops. Henry Cavill, Eiza Gonzalez. The top secret combat unit, composed of a motley crew of rogues and mavericks led by Gus March-Phillipps (Henry Cavill), goes on a daring mission against the Nazis using entirely unconventional and utterly \"ungentlemanly\" fighting techniques. Ultimately, the task force's audacious approach changed the course of the war and laid the foundation for the British SAS and modern black ops warfare.",
-      "category": "Drama"
-    },
     {
       "start": "2027-01-01T22:50:00+00:00",
       "stop": "2027-01-02T00:25:00+00:00",
@@ -348,6 +262,50 @@
       ],
       "description": "Tom Baker è finalmente riuscito a fare avverare il suo sogno di allenare una squadra di football! Deve quindi traslocare insieme alla famiglia dalla tranquilla località di campagna dove vive alla città dove dovrà assumere il suo nuovo incarico. Non tutti, però, sono contenti del cambiamento... La movimentata routine provinciale dei Baker verrà interrotta quando al patriarca, coach di football americano, verrà offerta la panchina dei propri sogni, quella degli Stallions; per allenare la prestigiosa squadra dovrà però spostarsi in una grande città, con tutta la famiglia al seguito. Tra tentativi di sabotaggio da parte dei ragazzi, scontenti del trasferimento, e una irripetibile opportunità di carriera che allontanerà mamma Kate da casa per alcuni giorni, Tom cercherà di non essere travolto dalla scatenata dozzina. Con esiti disastrosi.",
       "category": "Comedy"
+    },
+    {
+      "start": "2027-01-09T19:50:00+00:00",
+      "stop": "2027-01-09T22:00:00+00:00",
+      "channel": "Tipik",
+      "title": "La somme de toutes les peurs",
+      "subtitle": "",
+      "directors": [
+        "Phil Alden Robinson",
+        "Mace Neufeld"
+      ],
+      "matched_director": "Phil Alden Robinson",
+      "actors": [
+        "Ben Affleck",
+        "Morgan Freeman",
+        "James Cromwell",
+        "Liev Schreiber",
+        "Bridget Moynahan",
+        "Alan Bates"
+      ],
+      "description": "Le Président russe vient de décéder. Un groupe de terroristes néo-nazis parvient à s'emparer d'une bombe nucléaire datant de la Guerre du Kippour et fait exploser une bombe chimique sur Grozny, anéantissant ainsi la capitale tchétchène au nom du gouvernement russe. Leur prochaine cible : la ville américaine de Baltimore, où doit se dérouler la finale du Superbowl. Les terroristes espèrent ainsi que la panique générale relancera la défunte Guerre Froide. Le directeur de la CIA, Bill Cabot, engage alors les services d'un brillant et intègre agent spécialiste de la Russie, Jack Ryan, afin de faire la lumière sur les derniers événements. Selon celui-ci, les principaux responsables ne sont pas les autorités russes, mais bien des terroristes. Jack doit faire vite pour trouver des preuves tangibles qui corroboreront sa thèse.",
+      "category": "Action"
+    },
+    {
+      "start": "2027-01-09T22:30:00+00:00",
+      "stop": "2027-01-09T23:10:00+00:00",
+      "channel": "AB3",
+      "title": "New York, Unité Spéciale",
+      "subtitle": "Affronter ses démons",
+      "directors": [
+        "Timothy Busfield",
+        "Dick Wolf"
+      ],
+      "matched_director": "Timothy Busfield",
+      "actors": [
+        "Mariska Hargitay",
+        "Ice-T",
+        "Kelli Giddish",
+        "Peter Scanavino",
+        "Philip Winchester",
+        "B.D. Wong"
+      ],
+      "description": "Une jeune femme prévient la police après avoir découvert son voisin, Michael Fuller, mort. Il semble que l'homme se soit suicidé. Mais la patrouille qui est intervenue fait appel à l'unité spéciale car ils ont découvert près du corps des photos de jeunes enfants dénudés. Les enquêteurs sont donc lancés sur la piste d'un pédophile présumé et le suicide pourrait bien être un meurtre.",
+      "category": "Crime"
     }
   ]
 }
